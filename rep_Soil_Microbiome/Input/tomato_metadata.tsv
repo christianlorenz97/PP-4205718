@@ -1,0 +1,19 @@
+SampleID	Species	BMR_ID	Time	Treatment	Regime	Group	Pot_ID	Pot_number	Replicate	Include	Exclusion_reason
+S1	Tomato	1742074F1734501	T0	NOI	Pre-stress	T0_NOI	tomato_1	1	1	yes	
+S2	Tomato	1742075F1734502	T0	NOI	Pre-stress	T0_NOI	tomato_7	7	2	yes	
+S3	Tomato	1742076F1734503	T0	NOI	Pre-stress	T0_NOI	tomato_3	3	3	yes	
+S4	Tomato	1742077F1734504	T0	MIX	Pre-stress	T0_MIX	tomato_15	15	1	yes	
+S5	Tomato	1742078F1734505	T0	MIX	Pre-stress	T0_MIX	tomato_19	19	2	yes	
+S6	Tomato	1742079F1734506	T0	MIX	Pre-stress	T0_MIX	tomato_24	24	3	yes	
+S7	Tomato	1742080F1734507	Tf	NOI	WW	Tf_WW_NOI	tomato_1	1	1	yes	
+S8	Tomato	1742081F1734508	Tf	NOI	WW	Tf_WW_NOI	tomato_3	3	2	yes	
+S9	Tomato	1742082F1734509	Tf	NOI	WW	Tf_WW_NOI	tomato_6	6	3	yes	
+S10	Tomato		Tf	MIX	WW	Tf_WW_MIX	tomato_13	13	1	no	PCR amplification failed
+S11	Tomato	1742084F1734511	Tf	MIX	WW	Tf_WW_MIX	tomato_17	17	2	yes	
+S12	Tomato	1742085F1734512	Tf	MIX	WW	Tf_WW_MIX	tomato_18	18	3	yes	
+S13	Tomato	1742086F1734513	Tf	NOI	WS	Tf_WS_NOI	tomato_2	2	1	yes	
+S14	Tomato	1742087F1734514	Tf	NOI	WS	Tf_WS_NOI	tomato_7	7	2	yes	
+S15	Tomato	1742088F1734515	Tf	NOI	WS	Tf_WS_NOI	tomato_8	8	3	yes	
+S16	Tomato	1742089F1734516	Tf	MIX	WS	Tf_WS_MIX	tomato_19	19	1	yes	
+S17	Tomato	1742090F1734517	Tf	MIX	WS	Tf_WS_MIX	tomato_22	22	2	yes	
+S18	Tomato	1742091F1734518	Tf	MIX	WS	Tf_WS_MIX	tomato_24	24	3	yes	
